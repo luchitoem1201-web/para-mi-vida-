@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Luciano & Belén ❤️</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family: 'Segoe UI', sans-serif;
+    background:#f8f3ee;
+    color:#4d4038;
+    line-height:1.7;
+}
+
+header{
+    background:#efe4da;
+    text-align:center;
+    padding:60px 20px;
+}
+
+header h1{
+    font-size:3rem;
+    margin-bottom:10px;
+}
+
+header p{
+    font-size:1.1rem;
+    max-width:600px;
+    margin:auto;
+}
+
+.foto-portada{
+    width:90%;
+    max-width:500px;
+    margin-top:30px;
+    border-radius:20px;
+    box-shadow:0 8px 20px rgba(0,0,0,.15);
+}
+
+section{
+    max-width:900px;
+    margin:auto;
+    padding:60px 25px;
+}
+
+h2{
+    text-align:center;
+    margin-bottom:25px;
+    color:#705d4f;
+}
+
+.tarjeta{
+    background:white;
+    padding:25px;
+    border-radius:18px;
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+}
+
+.boton{
+    display:block;
+    margin:auto;
+    padding:14px 25px;
+    border:none;
+    border-radius:12px;
+    background:#c89d9d;
+    color:white;
+    cursor:pointer;
+    font-size:16px;
+}
+
+.boton:hover{
+    opacity:.9;
+}
+
+#mensaje{
+    display:none;
+    margin-top:20px;
+    text-align:center;
+    font-size:1.2rem;
+}
+
+.contador{
+    text-align:center;
+    font-size:1.2rem;
+}
+
+.fecha{
+    margin-bottom:25px;
+}
+
+.fecha h3{
+    color:#876d5b;
+}
+
+.galeria{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:20px;
+}
+
+.galeria img{
+    width:320px;
+    max-width:100%;
+    border-radius:18px;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+.ojo{
+    width:280px;
+    max-width:100%;
+    display:block;
+    margin:0 auto 25px auto;
+    border-radius:18px;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+footer{
+    background:#efe4da;
+    padding:60px 25px;
+}
+
+footer .tarjeta{
+    max-width:900px;
+    margin:auto;
+}
+
+footer p{
+    margin-bottom:15px;
+}
+
+@media(max-width:600px){
+
+header h1{
+    font-size:2.2rem;
+}
+
+section{
+    padding:40px 20px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<h1>Luciano & Belén ❤️</h1>
+
+<p>
+Una pequeña página para Belén.
+<br><br>
+Porque hay personas que merecen algo más que unas simples palabras.
+</p>
+
+<img src="juntos.jpeg" class="foto-portada">
+
+</header>
+
+<section>
+
+<h2>💌 Un pequeño mensaje</h2>
+
+<button class="boton" onclick="mostrarMensaje()">
+Abrí esto ❤️
+</button>
+
+<div id="mensaje">
+
+<p><strong>Te amo muchísimo ❤️</strong></p>
+
+<p>
+Más de lo que puedo explicar con una sola página.
+</p>
+
+</div>
+
+</section>
+
+<section>
+
+<h2>⏳ Nuestro tiempo juntos</h2>
+
+<div class="tarjeta contador">
+
+<p id="contador"></p>
+
+<br>
+
+<p>
+Cada día a tu lado se convirtió en un recuerdo que vale la pena guardar.
+</p>
+
+</div>
+
+</section>
+
+<section>
+
+<h2>📅 Fechas importantes</h2>
+
+<div class="tarjeta">
+
+<div class="fecha">
+
+<h3>03 de julio de 2023</h3>
+
+<p>
+El día que te conocí.
+</p>
+
+<p>
+Sin saberlo, ese día iba a convertirse en uno de los más importantes para mí.
+</p>
+
+</div>
+
+<div class="fecha">
+
+<h3>12 de julio de 2025</h3>
+
+<p>
+El día que comenzó nuestra historia.
+</p>
+
+<p>
+Un día que voy a recordar siempre.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2>📸 Nuestros momentos</h2>
+
+<p style="text-align:center; margin-bottom:25px;">
+Algunos recuerdos que quiero guardar para siempre ❤️
+</p>
+
+<div class="galeria">
+
+<img src="momentos1.jpeg">
+
+<img src="momentos2.jpeg">
+
+</div>
+
+</section>
+
+<section>
+
+<h2>Tus ojos</h2>
+
+<img src="ojos.jpeg" class="ojo">
+
+<div class="tarjeta">
+
+<p>
+Siempre me gustaron tus ojos.
+</p>
+
+<br>
+
+<p>
+Hay algo en ellos que me transmite tranquilidad y que hace que me quede observándolos más tiempo del que debería.
+</p>
+
+<br>
+
+<p>
+No sé exactamente cómo explicarlo, pero son una de esas cosas que siempre llaman mi atención y que nunca pasan desapercibidas para mí.
+</p>
+
+<br>
+
+<p>
+Cada vez que los veo encuentro algo diferente, algo que me vuelve a gustar una vez más.
+</p>
+
+<br>
+
+<p>
+Son una de esas pequeñas cosas que hacen que seas vos.
+</p>
+
+</div>
+
+</section>
+
+<section>
+
+<h2>❤️ Lo que más valoro</h2>
+
+<div class="tarjeta">
+
+<p>
+Hay muchas cosas que valoro de vos, pero si tuviera que elegir algunas serían tu forma de estar cuando te necesito, tu paciencia conmigo y la manera en que hacés que incluso los días normales sean especiales.
+</p>
+
+<br>
+
+<p>
+Son detalles que quizás parecen pequeños, pero para mí significan muchísimo.
+</p>
+
+<br>
+
+<p>
+Porque no se trata solamente de los momentos grandes o importantes, sino también de todas esas cosas simples que compartimos todos los días.
+</p>
+
+</div>
+
+</section>
+
+<footer>
+
+<div class="tarjeta">
+
+<h2>❤️ Para amor</h2>
+
+<p>
+Gracias por todo lo que hacés por mí cada día.
+</p>
+
+<p>
+Aunque a veces no encuentre las palabras exactas para decirlo, quiero que sepas que valoro muchísimo todo lo que compartimos juntos. Valoro cada conversación, cada salida, cada risa y cada momento que vivimos.
+</p>
+
+<p>
+Gracias por acompañarme cuando te necesito, por escucharme, por entenderme y por estar presente incluso en los días que no son tan fáciles.
+</p>
+
+<p>
+Desde que te conocí, muchas cosas cambiaron para bien. Me regalaste momentos que nunca voy a olvidar, experiencias que me hicieron crecer y recuerdos que voy a guardar siempre conmigo.
+</p>
+
+<p>
+Nunca me voy a arrepentir de haberte conocido aquel 03 de julio de 2023. Si pudiera volver atrás, volvería a elegir conocerte una y otra vez, porque conocerte fue una de las mejores cosas que me pasó.
+</p>
+
+<p>
+Gracias por ser como sos, amor. Gracias por tu cariño, por tu paciencia, por tu forma de cuidarme y por todo lo que hacés por mí, incluso en las cosas más pequeñas.
+</p>
+
+<p>
+No sé qué nos espera en el futuro, pero sí sé que estoy muy feliz de compartir este presente con vos. Y mientras pueda seguir creando recuerdos a tu lado, voy a seguir sintiéndome afortunado.
+</p>
+
+<p>
+Gracias por estos meses, por cada momento compartido y por todo el amor que me das.
+</p>
+
+<p>
+Y si hay algo de lo que estoy completamente seguro, es que nunca me voy a arrepentir de haberte conocido. Gracias por formar parte de mi vida y por todos los recuerdos que seguimos construyendo juntos.
+</p>
+
+<p>
+Te amo muchísimo ❤️
+</p>
+
+</div>
+
+</footer>
+
+<script>
+
+function mostrarMensaje(){
+
+const mensaje = document.getElementById("mensaje");
+
+if(mensaje.style.display === "block"){
+    mensaje.style.display = "none";
+}else{
+    mensaje.style.display = "block";
+}
+
+}
+
+function actualizarContador(){
+
+const inicio = new Date("2025-07-12");
+const hoy = new Date();
+
+let años = hoy.getFullYear() - inicio.getFullYear();
+let meses = hoy.getMonth() - inicio.getMonth();
+let dias = hoy.getDate() - inicio.getDate();
+
+if(dias < 0){
+    meses--;
+    dias += 30;
+}
+
+if(meses < 0){
+    años--;
+    meses += 12;
+}
+
+let texto = "";
+
+if(años > 0){
+    texto += años + " año" + (años > 1 ? "s " : " ");
+}
+
+texto += meses + " meses y " + dias + " días ❤️";
+
+document.getElementById("contador").innerHTML = texto;
+
+}
+
+actualizarContador();
+
+</script>
+
+</body>
+</html>
